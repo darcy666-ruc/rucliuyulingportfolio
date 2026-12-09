@@ -66,7 +66,7 @@ img{max-width:100%;display:block}
 }
 .gate::before{
   content:"";position:absolute;inset:0;
-  background:url("img/loader-bg.webp") center 46%/cover no-repeat;
+  background:url("img/loader-bg.jpg") center 46%/cover no-repeat;
 }
 .gate::after{
   content:"";position:absolute;inset:0;
@@ -107,7 +107,7 @@ img{max-width:100%;display:block}
 /* 背景：素材4 暗调建筑小径，锚定星星所在的 46% 高度 */
 .loader::before{
   content:"";position:absolute;inset:0;
-  background:url("img/loader-bg.webp") center 46%/cover no-repeat;
+  background:url("img/loader-bg.jpg") center 46%/cover no-repeat;
 }
 /* 压暗罩层：上下压暗、中部建筑带保持可见 */
 .loader::after{
@@ -218,7 +218,7 @@ body.booting .cover-coord{animation:none !important;opacity:0 !important}
   content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
   background:
     linear-gradient(180deg,rgba(7,11,20,.90),rgba(7,11,20,.80)),
-    url("img/section-bg.webp") center/cover no-repeat;
+    url("img/section-bg.jpg") center/cover no-repeat;
 }
 .sec.gallery-sec .wrap{position:relative;z-index:1}
 .sec-head{max-width:760px;margin-bottom:clamp(34px,5vw,60px)}
@@ -260,7 +260,7 @@ body.booting .cover-coord{animation:none !important;opacity:0 !important}
   background:
     linear-gradient(180deg,rgba(4,7,13,.62) 0%,rgba(4,7,13,.16) 30%,rgba(4,7,13,.22) 58%,rgba(4,7,13,.86) 100%),
     radial-gradient(70% 46% at 50% 44%,rgba(4,7,13,.6),rgba(4,7,13,0) 100%),
-    url("img/loader-bg.webp") center center / cover no-repeat,
+    url("img/loader-bg.jpg") center center / cover no-repeat,
     var(--night-900);
   filter:saturate(1.12) brightness(1.16);
   transform:scale(1.04);
