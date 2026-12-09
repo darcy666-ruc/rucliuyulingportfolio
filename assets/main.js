@@ -358,24 +358,9 @@
     var note = $("#mbtiNote");
     if (note) note.textContent = M.note || "";
 
-    // 人格卡：纯 CSS 绘制（站点配色），内容全部取自 content.js
-    var art = $("#mbtiArt");
-    if (art) {
-      if (M.card === false) { art.style.display = "none"; }
-      else {
-        art.innerHTML =
-          '<div class="pc-eyebrow">' + esc(M.eyebrow || "MYERS-BRIGGS") + "</div>" +
-          '<div class="pc-code">' + esc(M.code) + "</div>" +
-          '<div class="pc-title">' + esc(M.cardTitle || M.title) + "</div>" +
-          '<div class="pc-traits-head">我的关键词</div>' +
-          '<div class="pc-traits">' +
-            (M.traits || []).map(function (t) {
-              return '<span class="pc-trait">' + esc(t) + "</span>";
-            }).join("") +
-          "</div>" +
-          '<div class="pc-foot">' + esc(M.cardFoot || "") + "</div>";
-      }
-    }
+    // 人格卡：素材11 图片
+    var mi = $("#mbtiImage");
+    if (mi) { if (M.image) mi.src = M.image; else mi.closest(".mbti-art").style.display = "none"; }
 
     // 星座
     var zi = $("#zodiacImage");
