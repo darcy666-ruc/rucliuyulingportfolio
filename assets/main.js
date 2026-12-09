@@ -333,6 +333,14 @@
   }
 
   function openResume() {
+    var u = S.profile.resume.url;
+    // 手机端：iframe 内嵌 PDF 普遍无法渲染，直接整页打开（系统自带 PDF 预览）
+    var isMobile = window.innerWidth < 640 || /Android|iPhone|iPad/i.test(navigator.userAgent);
+    if (isMobile) {
+      if (u) window.open(u, "_blank", "noopener");
+      else toast("简历 PDF 尚未上传");
+      return;
+    }
     var m = $("#pdfModal"), f = $("#pdfFrame");
     if (m && f) {
       if (!f.getAttribute("data-loaded")) { f.src = "assets/resume.pdf"; f.setAttribute("data-loaded", "1"); }
@@ -340,7 +348,6 @@
       document.body.classList.add("locked");
       return;
     }
-    var u = S.profile.resume.url;
     if (u) window.open(u, "_blank", "noopener");
     else toast("简历 PDF 尚未上传");
   }
@@ -658,6 +665,12 @@
     // 不依赖 canplaythrough：慢网（尤其手机）流式边下边播
     if (bgm && !bgmPlaying) bgm.play().catch(function () {});
   }
+  // 切走再回来（去外部作品页/推文页后返回）：音乐自动续播
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden && bgmKicked && !bgmPlaying && bgm) {
+      bgm.play().catch(function () {});
+    }
+  });
   // 加载页尝试自动播放；浏览器若拦截，则在首次点击 / 触摸 / 按键时开播
   if (bgm) {
     bgm.play().catch(function () {
