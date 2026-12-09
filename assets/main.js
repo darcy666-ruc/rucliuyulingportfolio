@@ -333,8 +333,13 @@
   }
 
   function openResume() {
-    var m = $("#pdfModal");
-    if (m) { m.hidden = false; document.body.classList.add("locked"); return; }
+    var m = $("#pdfModal"), f = $("#pdfFrame");
+    if (m && f) {
+      if (!f.getAttribute("data-loaded")) { f.src = "assets/resume.pdf"; f.setAttribute("data-loaded", "1"); }
+      m.hidden = false;
+      document.body.classList.add("locked");
+      return;
+    }
     var u = S.profile.resume.url;
     if (u) window.open(u, "_blank", "noopener");
     else toast("简历 PDF 尚未上传");
