@@ -297,7 +297,7 @@
             <span class="copy" role="button" tabindex="0">复制</span>
           </a>
         </div>
-        <div class="socials reveal" id="socials"></div>
+        <div class="socials reveal" id="socials" hidden></div>
       </div>
       <footer class="footer">
         <div>© <span id="year"></span> 刘玉玲 · 玉玉</div>
@@ -345,6 +345,20 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= 简历 PDF 页内预览 ================= -->
+<div class="pdf-modal" id="pdfModal" hidden>
+  <div class="pdf-card">
+    <div class="pdf-bar">
+      <span class="pdf-title">简历 · 刘玉玲</span>
+      <div style="display:flex;gap:10px">
+        <a class="pdf-open" href="assets/resume.pdf" target="_blank" rel="noopener">新窗口打开 ↗</a>
+        <button class="pdf-close" id="pdfClose" type="button" aria-label="关闭预览">×</button>
+      </div>
+    </div>
+    <iframe src="assets/resume.pdf" title="简历 PDF 预览"></iframe>
+  </div>
+</div>
 
 <!-- ================= 背景音乐 ================= -->
 <audio id="bgm" loop preload="auto" src="assets/audio/bgm.m4a"></audio>
