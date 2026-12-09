@@ -665,9 +665,10 @@
     // 不依赖 canplaythrough：慢网（尤其手机）流式边下边播
     if (bgm && !bgmPlaying) bgm.play().catch(function () {});
   }
-  // 切走再回来（去外部作品页/推文页后返回）：音乐自动续播
+  // 切走再回来（去外部作品页/推文页后返回）：音乐无条件续播
+  // 注意：不判断 bgmPlaying——手机切后台时音频状态可能不上报，保守直接 play
   document.addEventListener("visibilitychange", function () {
-    if (!document.hidden && bgmKicked && !bgmPlaying && bgm) {
+    if (!document.hidden && bgmKicked && bgm) {
       bgm.play().catch(function () {});
     }
   });
