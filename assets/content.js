@@ -11,7 +11,7 @@ window.SITE = {
     greeting: "哈喽哈喽，我是刘玉玲，你可以叫我玉玉～",
     opening: "初次见面 ✨ 请多多关照～",
     statement: "用内容与 AI，把文化遗产讲给更多人听。",
-    avatar: "assets/img/avatar-selfie.webp",
+    avatar: "assets/img/avatar-selfie.jpg",
     resume: { label: "简历 PDF", url: "assets/resume.pdf" },
 
     about: {
@@ -76,7 +76,7 @@ window.SITE = {
       ],
       note: "把事情推进到落地，是我的默认模式。",
       /* 人格卡：素材11 图片 */
-      image: "assets/img/mbti-estj.webp"
+      image: "assets/img/mbti-estj.jpg"
     },
 
     /* 星座：12月19日 · 第三区间 · 破界射手 */
@@ -90,7 +90,7 @@ window.SITE = {
       motto: "真正的自由，是敢走自己的路。",
       symbol: "穿门金箭",
       crystals: "黄水晶 × 虎眼石",
-      image: "assets/img/sagittarius.webp",
+      image: "assets/img/sagittarius.jpg",
       traits: [
         { title: "聪明且有深度", text: "求知欲旺盛，灵魂有深度，思想境界高，眼光犀利。是射手里「不完全是射手」的那一档。" },
         { title: "成熟沉稳", text: "紧邻摩羯座，吸纳了土象的沉稳隐忍，比其他区间的射手更内敛、更有耐心。年少时不那么耀眼，越往后越能爆发力量。" },
@@ -127,25 +127,25 @@ window.SITE = {
       states: [
         {
           key: "cold", label: "高冷", color: "#a9c8e8",
-          img: "assets/img/vn-1.webp", voice: "assets/audio/vn-1.m4a",
+          img: "assets/img/vn-1.jpg", voice: "assets/audio/vn-1.m4a",
           text: "所以呢？说重点！！",
           keywords: ["表面的ESTJ", "完美主义", "逻辑强者", "慕强又自强", "超独立", "自信有主见"]
         },
         {
           key: "tsundere", label: "傲娇", color: "#f49ab0",
-          img: "assets/img/vn-2.webp", voice: "assets/audio/vn-2.m4a",
+          img: "assets/img/vn-2.jpg", voice: "assets/audio/vn-2.m4a",
           text: "搞快点！这点东西都不会做？行，听姐的——重新做一遍。",
           keywords: ["雷厉风行", "恨铁不成钢", "高标准", "急性子"]
         },
         {
           key: "rage", label: "暴怒", color: "#ff5b5b",
-          img: "assets/img/vn-3.webp", voice: "assets/audio/vn-3.m4a",
+          img: "assets/img/vn-3.jpg", voice: "assets/audio/vn-3.m4a",
           text: "Damn！Damn！今天这事不做完，谁也别想下班。",
           keywords: ["狠劲", "说到做到", "不服输", "执行力"]
         },
         {
           key: "yujie", label: "靠谱", color: "#f3c969",
-          img: "assets/img/vn-4.webp", voice: "assets/audio/vn-4.m4a",
+          img: "assets/img/vn-4.jpg", voice: "assets/audio/vn-4.m4a",
           text: "算了，我来吧。——1 秒后：我已经帮你搞好了。",
           keywords: ["靠谱", "执行力", "定海神针", "满血版尺子姐"]
         }
@@ -162,7 +162,7 @@ window.SITE = {
       kind: "产品改版 / 交互设计",
       year: "2026",
       role: "独立完成",
-      cover: "assets/img/cover-rucrush.webp",
+      cover: "assets/img/cover-rucrush.jpg",
       url: "https://darcy666-ruc.github.io/rucrush-redesign/",
       urlLabel: "查看交互示意稿",
       summary: "把校园社交小程序 RUCrush 从「办事系统」改成「让人心动的校园产品」——先动心，再办事。含可点击的完整交互示意稿与修改清单。",
@@ -186,7 +186,7 @@ window.SITE = {
       kind: "Web 应用 / 独立开发",
       year: "2026",
       role: "独立开发",
-      cover: "assets/img/cover-schedule.webp",
+      cover: "assets/img/cover-schedule.jpg",
       url: "https://darcy666-ruc.github.io/ruc-2026-schedule/",
       urlLabel: "打开日程页面",
       summary: "为中国人民大学历史学院 2026 级硕士三班做的入学日程页：日历视图 + 每日安排 + 三个专业培养方案在线查看。覆盖全班 35 人，使用率 100%。",
@@ -210,7 +210,7 @@ window.SITE = {
       kind: "小程序 / 独立开发",
       year: "2026",
       role: "独立开发",
-      cover: "assets/img/cover-rshiji.webp",
+      cover: "assets/img/cover-rshiji.jpg",
       fit: "contain",
       url: "",
       urlLabel: "试用阶段",
@@ -234,7 +234,7 @@ window.SITE = {
       kind: "内容运营 / 排版",
       year: "2026",
       role: "文案 · 排版 · 图片",
-      cover: "assets/img/cover-tuiwen.webp",
+      cover: "assets/img/cover-tuiwen.jpg",
       fit: "contain",
       url: "",
       urlLabel: "",
@@ -266,12 +266,12 @@ window.SITE = {
 
   /* 影像记录：博物馆 / 活动 / 生活 */
   gallery: [
-    { src: "assets/img/gallery-museum.webp", caption: "博物馆 · 青铜器", tag: "看展" },
-    { src: "assets/img/gallery-ich.webp", caption: "中国非物质文化遗产馆 · 集章", tag: "非遗" },
-    { src: "assets/img/cover-tuiwen.webp", caption: "公众号推文 · 博士说 / 活动回顾 / 沙龙纪要", tag: "运营" },
-    { src: "assets/img/cafe-photo.webp", caption: "拍照 · 咖啡馆", tag: "日常" },
-    { src: "assets/img/gallery-cooking.webp", caption: "热爱做饭", tag: "日常" },
-    { src: "assets/img/flowers.webp", caption: "旅行 · 傍晚", tag: "日常" }
+    { src: "assets/img/gallery-museum.jpg", caption: "博物馆 · 青铜器", tag: "看展" },
+    { src: "assets/img/gallery-ich.jpg", caption: "中国非物质文化遗产馆 · 集章", tag: "非遗" },
+    { src: "assets/img/cover-tuiwen.jpg", caption: "公众号推文 · 博士说 / 活动回顾 / 沙龙纪要", tag: "运营" },
+    { src: "assets/img/cafe-photo.jpg", caption: "拍照 · 咖啡馆", tag: "日常" },
+    { src: "assets/img/gallery-cooking.jpg", caption: "热爱做饭", tag: "日常" },
+    { src: "assets/img/flowers.jpg", caption: "旅行 · 傍晚", tag: "日常" }
   ],
 
   /* 经历：时间轴（来自简历） */
@@ -337,11 +337,7 @@ window.SITE = {
     email: "2026100428@ruc.edu.cn",
     city: "北京",
     available: "最早入职：2026 年 12 月",
-    links: [
-      { label: "邮箱", url: "mailto:2026100428@ruc.edu.cn", handle: "2026100428@ruc.edu.cn" },
-      { label: "RUCrush 改版", url: "https://darcy666-ruc.github.io/rucrush-redesign/", handle: "交互示意稿" },
-      { label: "入学日程", url: "https://darcy666-ruc.github.io/ruc-2026-schedule/", handle: "2026 级硕士三班" }
-    ]
+    links: []
   },
 
   /* AI 小助手（脚本版问答） */
