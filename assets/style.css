@@ -213,13 +213,6 @@ body.booting .cover-coord{animation:none !important;opacity:0 !important}
 /* ---------- 通用 ---------- */
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
 .sec{position:relative;padding:clamp(84px,11vw,150px) 0}
-/* 影像日常：素材3 夜空窗墙做底，罩暗保证可读 */
-.sec.gallery-sec::before{
-  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
-  background:
-    linear-gradient(180deg,rgba(7,11,20,.90),rgba(7,11,20,.80)),
-    url("img/section-bg.jpg") center/cover no-repeat;
-}
 .sec.gallery-sec .wrap{position:relative;z-index:1}
 .sec-head{max-width:760px;margin-bottom:clamp(34px,5vw,60px)}
 .sec-idx{
@@ -908,7 +901,29 @@ body.entered .rail{opacity:1}
 .vn-prog{font-family:var(--mono);font-size:11px;color:var(--ink-3)}
 @keyframes vnBlink{50%{opacity:.35}}
 
-/* 背景音乐：导航栏右上角 */
+/* 简历 PDF 页内预览 */
+.pdf-modal{
+  position:fixed;inset:0;z-index:850;display:grid;place-items:center;
+  background:rgba(3,5,9,.82);backdrop-filter:blur(8px);
+}
+.pdf-modal[hidden]{display:none}
+.pdf-card{
+  width:min(92vw,920px);height:min(88vh,760px);
+  background:var(--night-800);border:1px solid var(--hair);border-radius:16px;
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.pdf-bar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:12px 18px;border-bottom:1px solid var(--hair);
+}
+.pdf-title{font-family:var(--serif);font-size:15px;color:var(--paper)}
+.pdf-open{font-size:12.5px;color:var(--gold);text-decoration:none;letter-spacing:.08em}
+.pdf-close{
+  width:32px;height:32px;border-radius:50%;cursor:pointer;
+  border:1px solid var(--hair);background:transparent;color:var(--paper);font-size:18px;line-height:1;
+}
+.pdf-card iframe{width:100%;height:100%;border:0;background:#fff}
+@media (max-width:600px){.pdf-card{width:96vw;height:82vh}}
 .bgm-btn{
   display:flex;align-items:center;gap:6px;
   margin-left:8px;padding:7px 13px;border-radius:999px;cursor:pointer;
