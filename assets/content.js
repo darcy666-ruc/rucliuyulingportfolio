@@ -75,10 +75,8 @@ window.SITE = {
         { k: "J", label: "判断" }
       ],
       note: "把事情推进到落地，是我的默认模式。",
-      /* 人格卡（CSS 绘制）：eyebrow / cardTitle / cardFoot 留空则用默认值 */
-      eyebrow: "MYERS-BRIGGS · 16 型人格",
-      cardTitle: "总经理型 · 行动派与秩序维护者",
-      cardFoot: "少内耗，多笃定 —— 计划一出，立刻行动。"
+      /* 人格卡：素材11 图片 */
+      image: "assets/img/mbti-estj.webp"
     },
 
     /* 星座：12月19日 · 第三区间 · 破界射手 */
