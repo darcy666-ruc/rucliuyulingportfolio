@@ -333,9 +333,24 @@
   }
 
   function openResume() {
+    var m = $("#pdfModal");
+    if (m) { m.hidden = false; document.body.classList.add("locked"); return; }
     var u = S.profile.resume.url;
     if (u) window.open(u, "_blank", "noopener");
     else toast("简历 PDF 尚未上传");
+  }
+  var pdfClose = $("#pdfClose"), pdfModal = $("#pdfModal");
+  if (pdfClose && pdfModal) {
+    pdfClose.addEventListener("click", function () {
+      pdfModal.hidden = true;
+      document.body.classList.remove("locked");
+    });
+    pdfModal.addEventListener("click", function (e) {
+      if (e.target === pdfModal) {
+        pdfModal.hidden = true;
+        document.body.classList.remove("locked");
+      }
+    });
   }
 
   function buildPersona() {
@@ -435,16 +450,7 @@
     });
 
     var box = $("#socials");
-    box.innerHTML = "";
-    (C.links || []).forEach(function (l) {
-      var empty = !l.url;
-      var a = el("a", "social" + (empty ? " is-empty" : ""),
-        "<b>" + esc(l.label) + "</b><span>" + esc(l.handle || "") + '</span><span class="arrow" aria-hidden="true">→</span>');
-      a.href = empty ? "#" : l.url;
-      if (!empty && l.url.indexOf("mailto:") !== 0) { a.target = "_blank"; a.rel = "noopener"; }
-      else if (empty) a.addEventListener("click", function (e) { e.preventDefault(); toast(l.label + " 待补充"); });
-      box.appendChild(a);
-    });
+    if (box) box.style.display = "none";
 
     var lt = $("#loaderToggle");
     if (lt) {
@@ -674,6 +680,11 @@
     var voice = new Audio();
     voice.preload = "auto";
     voice.volume = 0.95;
+    // 预加载四状态配音与立绘：点击秒切不卡
+    (V.states || []).forEach(function (st) {
+      var a = new Audio(); a.preload = "auto"; a.src = st.voice; a.load();
+      var pi = new Image(); pi.src = st.img;
+    });
     name.textContent = V.name;
     // 情绪切换指令按钮
     V.states.forEach(function (st, i) {
