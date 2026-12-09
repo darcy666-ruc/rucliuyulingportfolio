@@ -705,22 +705,13 @@ body.entered .rail{opacity:1}
 }
 .mbti-axes b{display:block;font-family:var(--serif);font-size:24px;color:var(--gold);font-weight:600}
 .mbti-axes span{display:block;margin-top:4px;font-size:12px;color:var(--ink-3);letter-spacing:.1em}
-/* 人格卡：CSS 绘制，配色取自站点变量（夜色 + 金 + 冰蓝），无外部图片 */
+/* 人格卡：素材11 图片 */
 .mbti-art{
   position:relative;overflow:hidden;
   border-radius:14px;border:1px solid var(--hair);margin-bottom:16px;
-  padding:26px 24px 22px;
-  background:
-    radial-gradient(120% 80% at 100% 0%,rgba(243,201,105,.14),transparent 58%),
-    radial-gradient(90% 70% at 0% 100%,rgba(169,200,232,.10),transparent 60%),
-    linear-gradient(160deg,var(--night-600),var(--night-800));
+  background:var(--night-700);
 }
-.mbti-art::before{
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:radial-gradient(rgba(169,200,232,.10) 1px,transparent 1px);
-  background-size:14px 14px;opacity:.5;
-}
-.mbti-art > *{position:relative;z-index:1}
+.mbti-art img{width:100%;height:auto;display:block}
 .pc-eyebrow{
   font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;line-height:1.9;
   color:var(--ink-3);text-transform:uppercase;
