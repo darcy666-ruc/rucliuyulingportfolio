@@ -423,7 +423,7 @@
       "<span>现居 <b>" + esc(C.city) + "</b></span><span><b>" + esc(C.available) + "</b></span>";
 
     var mail = $("#mail");
-    mail.href = "mailto:" + C.email;
+    mail.removeAttribute("href");
     $("#mailAddr").textContent = C.email;
     mail.addEventListener("click", function (e) {
       if (e.target.closest(".copy")) {
@@ -644,7 +644,8 @@
     });
   }
   function bgmStart() {
-    if (bgm && bgmReady && !bgmPlaying) bgm.play().catch(function () {});
+    // 不依赖 canplaythrough：慢网（尤其手机）流式边下边播
+    if (bgm && !bgmPlaying) bgm.play().catch(function () {});
   }
   // 加载页尝试自动播放；浏览器若拦截，则在首次点击 / 触摸 / 按键时开播
   if (bgm) {
